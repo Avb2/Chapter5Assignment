@@ -1,10 +1,6 @@
-<<<<<<< HEAD
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
 plugins {
-    alias(libs.plugins.android.application) apply false
-=======
-plugins {
-    alias(libs.plugins.android.application)
+    id("com.android.application")
+    kotlin("android")
 }
 
 android {
@@ -37,7 +33,6 @@ android {
 }
 
 dependencies {
-
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
@@ -46,5 +41,4 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
->>>>>>> 65d599e315cdb1ce9e68101e7a0bddc5dbec00cf
 }
